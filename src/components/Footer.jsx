@@ -2,7 +2,7 @@ function Footer() {
   return (
     <footer>
       <p>
-        Made with <em>React</em> at <a href="#">Le Reacteur</a> By{" "}
+        Made with <span>React</span> at <a href="#">Le Reacteur</a> By{" "}
         <a href="#">Ewa Majowska</a>
       </p>
     </footer>
